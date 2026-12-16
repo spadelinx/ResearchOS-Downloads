@@ -1,0 +1,1 @@
+{"payload":"{\"version\":\"0.1.0-rc.7\",\"platform\":\"windows-x86_64\",\"size\":24389361,\"sha256\":\"bedda7321d5dcb70d124c6586acbc49c7cddf909b999b0ba2c6e8c913e532c79\",\"notes\":\"新增自动检查更新、签名校验、升级前备份和启动失败回滚。\"}","signature":"h/hEVlJKnkbxy7GZXeZvXjKLZr/oi48uxVHkD9zxKlBFdP0eggefI3Gd45Zf5giS8uJYY0LddLkDzNrUE3OeAA=="}
