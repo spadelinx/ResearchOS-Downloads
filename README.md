@@ -4,7 +4,7 @@ Windows x64 桌面应用。用于管理科研项目、事务日历、稿件与�
 
 ## 下载与安装
 
-[下载 RC17 安装包](https://github.com/spadelinx/ResearchOS-Downloads/releases/download/v0.1.0-rc.17/ResearchOS-0.1.0-rc.17-Windows-x64-setup.exe) · [查看所有版本](https://github.com/spadelinx/ResearchOS-Downloads/releases) · 下载发布附件中的 Windows x64 安装程序。系统需要 Microsoft Edge WebView2，应用已包含 Node.js 运行时。候选版未使用 Windows 代码签名证书。可使用 PowerShell 的 `Get-FileHash` 命令核对发布页列出的 SHA-256。
+[下载 RC18 安装包](https://github.com/spadelinx/ResearchOS-Downloads/releases/download/v0.1.0-rc.18/ResearchOS-0.1.0-rc.18-Windows-x64-setup.exe) · [查看所有版本](https://github.com/spadelinx/ResearchOS-Downloads/releases) · 下载发布附件中的 Windows x64 安装程序。系统需要 Microsoft Edge WebView2，应用已包含 Node.js 运行时。候选版未使用 Windows 代码签名证书。可使用 PowerShell 的 `Get-FileHash` 命令核对发布页列出的 SHA-256。
 
 旧版用户请先退出应用，备份用户目录中的 `.researchos` 文件夹，包括主库和题录库。自定义数据库需单独备份。RC6 及之前版本需手动安装一次。若提示卸载旧版，请保留用户数据。旧版免安装用户请在升级后从开始菜单打开新版本。
 
@@ -13,6 +13,8 @@ Windows x64 桌面应用。用于管理科研项目、事务日历、稿件与�
 从 0.1.0-rc.7 开始，桌面应用会在启动时及运行期间每 24 小时检查一次更新。RC9 及以后可从侧栏「检查更新」手动检查或关闭自动检查，RC7、RC8 可从「数据管理」进入。发现新版后点击「下载更新」，完成校验后保存工作，再选择「退出并安装」。版本清单由独立的发布密钥签名，安装包在下载后和启动前均按清单校验。
 
 RC11 增加项目视图、跨模块本地搜索及按稿件授权的投稿查询。应用支持内嵌访问 Web of Science、联合检索和按 DOI 去重。论文卡片可显示期刊影响因子、JCR 分区和中科院大小类分区。安装器会为新建和迁移的快捷方式指定独立图标。自 RC8 起，下载更新时优先使用 Windows 系统网络设置。RC7 如遇下载超时，请退出并备份后手动安装 RC15。
+
+RC18 带来界面整体重设计（「书卷编辑部」设计语言：衬线标题与数字、凸面卡片、统一控件与主题配色）与学业进度/个人设置重构：总览进度卡显示大号百分比和年级徽章，毕业条件卡可直接登记或移除论文，个人设置分区填写并实时预览年级与百分比、一键填入建议毕业日期、逐字段校验。前沿追踪新增撤稿/更正/关注核查、规则判级持久化与「待复核」队列。WebDAV 配置文案简化为「密码」「加密口令」。与 RC17 的 WebDAV v4 快照保持兼容，可直接升级。
 
 RC17 实现全量加密同步：WebDAV 快照扩展到主库全部数据与题录库（文献、阅读记录、订阅主题等，仅主题外观不上传），稿件附件与数据集以内容寻址加密副本随快照同步（单文件不超过 64MB，超限自动跳过并在同步状态提示）。**两端需都升级到 RC17 才能继续同步**，RC16 及更早版本无法读取新快照格式。主工作区六类记录新增真正的删除：列表行悬停或详情页操作，级联子项前确认框列出影响范围，不可恢复。科研日历重做：翻月导航、今天高亮、事件按类型着色、近期截止摘要条。
 
