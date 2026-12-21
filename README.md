@@ -4,9 +4,13 @@ Windows x64 桌面应用。用于管理科研项目、事务日历、稿件与�
 
 ## 下载与安装
 
-[下载 RC20 安装包](https://github.com/spadelinx/ResearchOS-Downloads/releases/download/v0.1.0-rc.20/ResearchOS-0.1.0-rc.20-Windows-x64-setup.exe) · [查看所有版本](https://github.com/spadelinx/ResearchOS-Downloads/releases) · 下载发布附件中的 Windows x64 安装程序。系统需要 Microsoft Edge WebView2，应用已包含 Node.js 运行时。候选版未使用 Windows 代码签名证书。可使用 PowerShell 的 `Get-FileHash` 命令核对发布页列出的 SHA-256。
+[下载 RC21 安装包](https://github.com/spadelinx/ResearchOS-Downloads/releases/download/v0.1.0-rc.21/ResearchOS-0.1.0-rc.21-Windows-x64-setup.exe) · [查看所有版本](https://github.com/spadelinx/ResearchOS-Downloads/releases) · 下载发布附件中的 Windows x64 安装程序。系统需要 Microsoft Edge WebView2，应用已包含 Node.js 运行时。候选版未使用 Windows 代码签名证书。可使用 PowerShell 的 `Get-FileHash` 命令核对发布页列出的 SHA-256。
 
 旧版用户请先退出应用，备份用户目录中的 `.researchos` 文件夹，包括主库和题录库。自定义数据库需单独备份。RC6 及之前版本需手动安装一次。若提示卸载旧版，请保留用户数据。旧版免安装用户请在升级后从开始菜单打开新版本。
+
+## RC21 新功能
+
+科研日历新增月、周、日视图。点击空白日期或时间格即可新建独立日程，支持全天、跨天、分类、地点和备注。任务、里程碑和修回期限仍可拖动改期，近期截止可按需展开。首次启动会将主库升级到 v13，旧版无法直接打开升级后的库。请先退出应用并备份主库和题录库；使用 WebDAV 的设备请全部升级后再同步。
 
 ## RC20 新功能
 
@@ -16,7 +20,7 @@ Windows x64 桌面应用。用于管理科研项目、事务日历、稿件与�
 
 从 0.1.0-rc.7 开始，桌面应用会在启动时及运行期间每 24 小时检查一次更新。RC9 及以后可从导航栏「检查更新」手动检查或关闭自动检查，RC7、RC8 可从「数据管理」进入。发现新版后点击「下载更新」，完成校验后保存工作，再选择「退出并安装」。版本清单由独立的发布密钥签名，安装包在下载后和启动前均按清单校验。
 
-RC11 增加项目视图、跨模块本地搜索及按稿件授权的投稿查询。应用支持内嵌访问 Web of Science、联合检索和按 DOI 去重。论文卡片可显示期刊影响因子、JCR 分区和中科院大小类分区。安装器会为新建和迁移的快捷方式指定独立图标。自 RC8 起，下载更新时优先使用 Windows 系统网络设置。RC7 如遇下载超时，请退出并备份后手动安装 RC20。
+RC11 增加项目视图、跨模块本地搜索及按稿件授权的投稿查询。应用支持内嵌访问 Web of Science、联合检索和按 DOI 去重。论文卡片可显示期刊影响因子、JCR 分区和中科院大小类分区。安装器会为新建和迁移的快捷方式指定独立图标。自 RC8 起，下载更新时优先使用 Windows 系统网络设置。RC7 如遇下载超时，请退出并备份后手动安装 RC21。
 
 RC19 工作区统一为浅灰背景与白色卡片，移除配色和插画选择。顶部可切换左侧导航和底部导航，个人头像位于左上角。首页新增未来 7、14 或 30 天的任务排期、完成率与明细。按 K 或 Ctrl+K 搜索页面和本地记录，支持方向键和回车跳转。与 RC18 的 WebDAV v4 快照兼容。升级前请退出应用并备份主库和题录库。
 
