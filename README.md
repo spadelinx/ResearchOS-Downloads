@@ -4,9 +4,13 @@ Windows x64 桌面应用。用于管理科研项目、事务日历、稿件与�
 
 ## 下载与安装
 
-[下载 RC23 安装包](https://github.com/spadelinx/ResearchOS-Downloads/releases/download/v0.1.0-rc.23/ResearchOS-0.1.0-rc.23-Windows-x64-setup.exe) · [查看所有版本](https://github.com/spadelinx/ResearchOS-Downloads/releases) · 下载发布附件中的 Windows x64 安装程序。系统需要 Microsoft Edge WebView2，应用已包含 Node.js 运行时。候选版未使用 Windows 代码签名证书。可使用 PowerShell 的 `Get-FileHash` 命令核对发布页列出的 SHA-256。
+[下载 RC24 安装包](https://github.com/spadelinx/ResearchOS-Downloads/releases/download/v0.1.0-rc.24/ResearchOS-0.1.0-rc.24-Windows-x64-setup.exe) · [查看所有版本](https://github.com/spadelinx/ResearchOS-Downloads/releases) · 下载发布附件中的 Windows x64 安装程序。系统需要 Microsoft Edge WebView2，应用已包含 Node.js 运行时。候选版未使用 Windows 代码签名证书。可使用 PowerShell 的 `Get-FileHash` 命令核对发布页列出的 SHA-256。
 
 旧版用户请先退出应用，备份用户目录中的 `.researchos` 文件夹，包括主库和题录库。自定义数据库需单独备份。RC6 及之前版本需手动安装一次。若提示卸载旧版，请保留用户数据。旧版免安装用户请在升级后从开始菜单打开新版本。
+
+## RC24 新功能
+
+科研项目页重做：列表按纵向 / 横向 / 未分类分组，看板按待开始、进行中、已搁置、已完成四列，可拖拽卡片或下拉切换状态；卡片显示下一步行动，支持星标、状态筛选（含已归档）与列表 / 看板切换，项目详情可编辑简介、类型与状态。主库升级到 v16：升级后首次启动会在页面顶部显示数据库升级提示，请先退出应用并备份主库、题录库与自定义数据目录；RC23 及更早版本无法直接打开升级后的数据库，使用 WebDAV 的设备请全部升级到 RC24 后再同步。界面细节：移除顶栏左上角返回按钮（保留 Alt + ← 与页内返回），各模块只保留右上角唯一新建按钮，修复侧栏导航首尾选中高亮被裁成椭圆，界面字体换为 Noto Sans SC、Noto Serif SC 与 Cascadia Mono。
 
 ## RC23 新功能
 
