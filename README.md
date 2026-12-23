@@ -4,9 +4,13 @@ Windows x64 桌面应用。用于管理科研项目、事务日历、稿件与�
 
 ## 下载与安装
 
-[下载 RC24 安装包](https://github.com/spadelinx/ResearchOS-Downloads/releases/download/v0.1.0-rc.24/ResearchOS-0.1.0-rc.24-Windows-x64-setup.exe) · [查看所有版本](https://github.com/spadelinx/ResearchOS-Downloads/releases) · 下载发布附件中的 Windows x64 安装程序。系统需要 Microsoft Edge WebView2，应用已包含 Node.js 运行时。候选版未使用 Windows 代码签名证书。可使用 PowerShell 的 `Get-FileHash` 命令核对发布页列出的 SHA-256。
+[下载 RC25 安装包](https://github.com/spadelinx/ResearchOS-Downloads/releases/download/v0.1.0-rc.25/ResearchOS-0.1.0-rc.25-Windows-x64-setup.exe) · [查看所有版本](https://github.com/spadelinx/ResearchOS-Downloads/releases) · 下载发布附件中的 Windows x64 安装程序。系统需要 Microsoft Edge WebView2，应用已包含 Node.js 运行时。候选版未使用 Windows 代码签名证书。可使用 PowerShell 的 `Get-FileHash` 命令核对发布页列出的 SHA-256。
 
 旧版用户请先退出应用，备份用户目录中的 `.researchos` 文件夹，包括主库和题录库。自定义数据库需单独备份。RC6 及之前版本需手动安装一次。若提示卸载旧版，请保留用户数据。旧版免安装用户请在升级后从开始菜单打开新版本。
+
+## RC25 新功能
+
+全新安装自动预填 3 个参考科研项目（国家自然科学基金青年科学基金项目、省重点研发计划子课题：边缘智能推理引擎、企业合作：工业质检视觉系统开发），包含简介、纵向 / 横向类型、状态与星标，可自由编辑或删除；已有数据库和通过检查更新升级的用户不会补入。修复窄窗口（宽度 ≤ 1210px）下页头面包屑被隐藏导致顶部出现大片空白的问题。数据库保持 v16，与 RC24 兼容，可直接升级；使用 WebDAV 的设备需两端均为 RC24 或更高版本。
 
 ## RC24 新功能
 
