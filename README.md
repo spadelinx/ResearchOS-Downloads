@@ -4,9 +4,15 @@ Windows x64 桌面应用。用于管理科研项目、事务日历、稿件与�
 
 ## 下载与安装
 
-[下载 RC25 安装包](https://github.com/spadelinx/ResearchOS-Downloads/releases/download/v0.1.0-rc.25/ResearchOS-0.1.0-rc.25-Windows-x64-setup.exe) · [查看所有版本](https://github.com/spadelinx/ResearchOS-Downloads/releases) · 下载发布附件中的 Windows x64 安装程序。系统需要 Microsoft Edge WebView2，应用已包含 Node.js 运行时。候选版未使用 Windows 代码签名证书。可使用 PowerShell 的 `Get-FileHash` 命令核对发布页列出的 SHA-256。
+[下载 RC26 安装包](https://github.com/spadelinx/ResearchOS-Downloads/releases/download/v0.1.0-rc.26/ResearchOS-0.1.0-rc.26-Windows-x64-setup.exe) · [查看所有版本](https://github.com/spadelinx/ResearchOS-Downloads/releases) · 下载发布附件中的 Windows x64 安装程序。系统需要 Microsoft Edge WebView2，应用已包含 Node.js 运行时。候选版未使用 Windows 代码签名证书。可使用 PowerShell 的 `Get-FileHash` 命令核对发布页列出的 SHA-256。
 
 旧版用户请先退出应用，备份用户目录中的 `.researchos` 文件夹，包括主库和题录库。自定义数据库需单独备份。RC6 及之前版本需手动安装一次。若提示卸载旧版，请保留用户数据。旧版免安装用户请在升级后从开始菜单打开新版本。
+
+## RC26 新功能
+
+科技简报新增述评：打开「通知 → 科研简报」的一期推送，顶部「本期综述」默认折叠、点击展开，提供不调用 AI 的离线规则式摘要（统计题名、摘要、来源与日期并套用中英文模板，不是翻译，论文题名和摘要保留原文）与 AI 述评（在「设置 → AI 配置」选择 OpenAI 兼容接口、Anthropic 或本机 Ollama，可用「获取模型」读取可用模型；生成时向该接口发送本期论文题名、作者、期刊、日期和摘要，中英两版一次生成并缓存在本机）。综述支持中文 / English / 中英对照切换并记住选择；API Key 仅存本机并在安装版经 Windows 加密，不随 WebDAV 同步。WebDAV 配置输入内容（网址、账号、密码、加密口令、同步频率）保存在本机并经 Windows 加密，断开、刷新或重启后自动填回，仅在「清除配置」时删除。
+
+「论文与投稿」按科研项目卡片版式重做，支持按项目或投稿状态分组；点击项目 / 论文卡片及所有新增入口改为横向悬浮框编辑；底部导航将学术简历与博士进度移至 Logo 右侧；个性签名默认「今天要开心！」（清空后显示「个性签名」）；统一教育阶段并增加当前阶段学校。主库自动升级至 v18，旧版无法直接打开升级后的数据库，请先退出应用并备份主库、题录库与自定义数据目录；使用 WebDAV 时请先升级所有设备至 RC26 再同步。
 
 ## RC25 新功能
 
@@ -30,7 +36,7 @@ Windows x64 桌面应用。用于管理科研项目、事务日历、稿件与�
 
 ## RC20 新功能
 
-新增七来源论文检索、排除词与高级筛选，支持按日、周、月在本机推送原文摘要。简报不调用 AI；退出后暂停，下次启动补跑。用户配置移至 Logo 下方，WebDAV 可直接改频、断开保留表单，修复连接测试和更新下载超时。升级前请退出并备份主库和题录库。旧版若提示“输入无效”，请重新检查更新或手动安装。
+新增七来源论文检索、排除词与高级筛选，支持按日、周、月在本机推送原文摘要。当时简报不调用 AI（RC26 起可选择离线规则式或 AI 述评）；退出后暂停，下次启动补跑。用户配置移至 Logo 下方，WebDAV 可直接改频、断开保留表单，修复连接测试和更新下载超时。升级前请退出并备份主库和题录库。旧版若提示“输入无效”，请重新检查更新或手动安装。
 
 ## 更新
 
