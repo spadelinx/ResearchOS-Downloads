@@ -4,9 +4,15 @@ Windows x64 桌面应用。用于管理科研项目、事务日历、稿件与�
 
 ## 下载与安装
 
-[下载 RC26 安装包](https://github.com/spadelinx/ResearchOS-Downloads/releases/download/v0.1.0-rc.26/ResearchOS-0.1.0-rc.26-Windows-x64-setup.exe) · [查看所有版本](https://github.com/spadelinx/ResearchOS-Downloads/releases) · 下载发布附件中的 Windows x64 安装程序。系统需要 Microsoft Edge WebView2，应用已包含 Node.js 运行时。候选版未使用 Windows 代码签名证书。可使用 PowerShell 的 `Get-FileHash` 命令核对发布页列出的 SHA-256。
+[下载 RC27 安装包](https://github.com/spadelinx/ResearchOS-Downloads/releases/download/v0.1.0-rc.27/ResearchOS-0.1.0-rc.27-Windows-x64-setup.exe) · [查看所有版本](https://github.com/spadelinx/ResearchOS-Downloads/releases) · 下载发布附件中的 Windows x64 安装程序。系统需要 Microsoft Edge WebView2，应用已包含 Node.js 运行时。候选版未使用 Windows 代码签名证书。可使用 PowerShell 的 `Get-FileHash` 命令核对发布页列出的 SHA-256。
 
 旧版用户请先退出应用，备份用户目录中的 `.researchos` 文件夹，包括主库和题录库。自定义数据库需单独备份。RC6 及之前版本需手动安装一次。若提示卸载旧版，请保留用户数据。旧版免安装用户请在升级后从开始菜单打开新版本。
+
+## RC27 新功能
+
+AI 配置支持保存多套服务与模型：在「设置 → AI 配置」可新建并命名多个供应商配置（OpenAI 兼容接口、Anthropic 或本机 Ollama），每个配置都可「获取模型」从接口读取模型列表并选择，或手动填写模型；保存后在列表中点击「设为当前」即可切换实际接入的服务与模型，也可编辑或删除单个配置，旧版单份 AI 配置会自动迁移。每个配置的 API Key 分别保存在本机，安装版经 Windows 加密，不随 WebDAV 同步。底部导航模式下个人名片与博士进度卡片统一尺寸。
+
+科技简报述评：打开「通知 → 科研简报」的一期推送，顶部「本期综述」默认折叠、点击展开，提供不调用 AI 的离线规则式摘要（统计并套用中英文模板，不是翻译）与使用当前 AI 配置生成的述评（向接口发送本期论文题名、作者、期刊、日期和摘要，中英两版一次生成并本机缓存）；支持中文 / English / 中英对照切换并记住选择。WebDAV 配置输入内容（网址、账号、密码、加密口令、同步频率）保存在本机并经 Windows 加密，断开、刷新或重启后自动填回，仅「清除配置」时删除。「论文与投稿」按科研项目卡片版式重做并改用悬浮框编辑；个性签名默认「今天要开心！」（清空后显示「个性签名」）；教育阶段统一并增加当前阶段学校。主库自动升级至 v18，旧版无法直接打开升级后的数据库，请先退出应用并备份主库、题录库与自定义数据目录；使用 WebDAV 时请先升级所有设备至 RC27 再同步。
 
 ## RC26 新功能
 
