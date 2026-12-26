@@ -4,9 +4,13 @@ Windows x64 桌面应用。用于管理科研项目、事务日历、稿件与�
 
 ## 下载与安装
 
-[下载 RC27 安装包](https://github.com/spadelinx/ResearchOS-Downloads/releases/download/v0.1.0-rc.27/ResearchOS-0.1.0-rc.27-Windows-x64-setup.exe) · [查看所有版本](https://github.com/spadelinx/ResearchOS-Downloads/releases) · 下载发布附件中的 Windows x64 安装程序。系统需要 Microsoft Edge WebView2，应用已包含 Node.js 运行时。候选版未使用 Windows 代码签名证书。可使用 PowerShell 的 `Get-FileHash` 命令核对发布页列出的 SHA-256。
+[下载 RC28 安装包](https://github.com/spadelinx/ResearchOS-Downloads/releases/download/v0.1.0-rc.28/ResearchOS-0.1.0-rc.28-Windows-x64-setup.exe) · [查看所有版本](https://github.com/spadelinx/ResearchOS-Downloads/releases) · 下载发布附件中的 Windows x64 安装程序。系统需要 Microsoft Edge WebView2，应用已包含 Node.js 运行时。候选版未使用 Windows 代码签名证书。可使用 PowerShell 的 `Get-FileHash` 命令核对发布页列出的 SHA-256。
 
 旧版用户请先退出应用，备份用户目录中的 `.researchos` 文件夹，包括主库和题录库。自定义数据库需单独备份。RC6 及之前版本需手动安装一次。若提示卸载旧版，请保留用户数据。旧版免安装用户请在升级后从开始菜单打开新版本。
+
+## RC28 新功能
+
+论文完成阶段：每篇论文可拆分为按顺序推进的完成阶段，新建论文自动预设「论文框架与实验设计 → 数据准备 → 模拟实验 → 结果整理 → 论文撰写 → 投稿」6 项待办，可在论文详情中直接改名、设置截止日期、删除或添加自定义阶段，并拖动 ⋮⋮（或聚焦后按上/下方向键）调整顺序。每个节点的时间可设可不设，只有设置了时间的节点出现在日历中；阶段区间自动划分，当前阶段到期未完成会自动整体顺延（该阶段延至今天，其后所有设了时间的阶段按原计划时长一起顺延），打钩完成后自动进入下一项。科研日历新增「论文阶段」分类，按阶段区间显示跨天条，完成阶段灰显划线，点击打开对应论文悬浮框，月视图拖动阶段条可平移计划截止日。「添加阶段」右侧新增「保存为预设阶段」，可保存多个模板（同名确认后覆盖）；「套用预设阶段」改为可选择内置默认预设或已保存模板的列表。主库自动升级至 v20，旧版无法直接打开升级后的数据库，请先退出应用并备份主库、题录库与自定义数据目录；使用 WebDAV 时请先升级所有设备至 RC28 再同步。
 
 ## RC27 新功能
 
