@@ -4,9 +4,15 @@ Windows x64 桌面应用。用于管理科研项目、事务日历、稿件与�
 
 ## 下载与安装
 
-[下载 RC29 安装包](https://github.com/spadelinx/ResearchOS-Downloads/releases/download/v0.1.0-rc.29/ResearchOS-0.1.0-rc.29-Windows-x64-setup.exe) · [查看所有版本](https://github.com/spadelinx/ResearchOS-Downloads/releases) · 下载发布附件中的 Windows x64 安装程序。系统需要 Microsoft Edge WebView2，应用已包含 Node.js 运行时。候选版未使用 Windows 代码签名证书。可使用 PowerShell 的 `Get-FileHash` 命令核对发布页列出的 SHA-256。
+[下载 RC30 安装包](https://github.com/spadelinx/ResearchOS-Downloads/releases/download/v0.1.0-rc.30/ResearchOS-0.1.0-rc.30-Windows-x64-setup.exe) · [查看所有版本](https://github.com/spadelinx/ResearchOS-Downloads/releases) · 下载发布附件中的 Windows x64 安装程序。系统需要 Microsoft Edge WebView2，应用已包含 Node.js 运行时。候选版未使用 Windows 代码签名证书。可使用 PowerShell 的 `Get-FileHash` 命令核对发布页列出的 SHA-256。
 
 旧版用户请先退出应用，备份用户目录中的 `.researchos` 文件夹，包括主库和题录库。自定义数据库需单独备份。RC6 及之前版本需手动安装一次。若提示卸载旧版，请保留用户数据。旧版免安装用户请在升级后从开始菜单打开新版本。
+
+## RC30 新功能
+
+界面可读性与细节优化：恢复概览「＋ 新建任务」的蓝色主按钮；前沿追踪「检索说明」展开后不再被挤成窄列。次要文字、输入框占位符、筛选选中态、项目/论文状态标签与进度条填充对比度提升，进度条由 8px 收细为 4px；小字号标签和移动端周条日期提升到 11px，统计数字使用等宽数字。640px 以下正文表单控件统一 16px（含日历新建日程弹窗），避免 iOS 聚焦放大。
+
+主库结构不变（仍为 v20），可与 RC29 直接互相打开；升级前请退出工作台并备份主库和独立题录库，使用 WebDAV 时请先升级所有设备至 RC30 再同步。
 
 ## RC29 新功能
 
