@@ -4,9 +4,19 @@ Windows x64 桌面应用。用于管理科研项目、事务日历、稿件与�
 
 ## 下载与安装
 
-[下载 RC28 安装包](https://github.com/spadelinx/ResearchOS-Downloads/releases/download/v0.1.0-rc.28/ResearchOS-0.1.0-rc.28-Windows-x64-setup.exe) · [查看所有版本](https://github.com/spadelinx/ResearchOS-Downloads/releases) · 下载发布附件中的 Windows x64 安装程序。系统需要 Microsoft Edge WebView2，应用已包含 Node.js 运行时。候选版未使用 Windows 代码签名证书。可使用 PowerShell 的 `Get-FileHash` 命令核对发布页列出的 SHA-256。
+[下载 RC29 安装包](https://github.com/spadelinx/ResearchOS-Downloads/releases/download/v0.1.0-rc.29/ResearchOS-0.1.0-rc.29-Windows-x64-setup.exe) · [查看所有版本](https://github.com/spadelinx/ResearchOS-Downloads/releases) · 下载发布附件中的 Windows x64 安装程序。系统需要 Microsoft Edge WebView2，应用已包含 Node.js 运行时。候选版未使用 Windows 代码签名证书。可使用 PowerShell 的 `Get-FileHash` 命令核对发布页列出的 SHA-256。
 
 旧版用户请先退出应用，备份用户目录中的 `.researchos` 文件夹，包括主库和题录库。自定义数据库需单独备份。RC6 及之前版本需手动安装一次。若提示卸载旧版，请保留用户数据。旧版免安装用户请在升级后从开始菜单打开新版本。
+
+## RC29 新功能
+
+科研简报推送论文评级：打开一期科研简报后，每篇论文卡片下方可选择相关性评级（未评级 / A 高相关 / B 较相关 / C 部分相关 / D 低相关），评级按推送任务保存在本机题录库，不随 WebDAV 同步，与前沿追踪订阅评级互不影响。
+
+科研简报论文题目与摘要双语：新增「生成中文翻译 / 重新翻译本期论文」按钮，由已配置的 AI 分批翻译本期论文题目和摘要并缓存到本机简报；「显示语言」同时作用于本期综述与论文卡片（中文显示译文、English 显示原文、中英对照同时显示原文与译文），切换语言不重复联网。
+
+AI 配置支持五种协议：OpenAI 兼容（Chat Completions）、OpenAI Responses、Anthropic 兼容、Gemini 兼容与本地 Ollama，各协议均支持获取模型；远程地址需 HTTPS，本机回环地址可用 HTTP，同一提供方或同一来源切换协议且 API Key 留空时复用已存密钥。
+
+主库结构不变（仍为 v20），可与 RC28 直接互相打开；升级前请退出工作台并备份主库和独立题录库，使用 WebDAV 时请先升级所有设备至 RC29 再同步。
 
 ## RC28 新功能
 
