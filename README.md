@@ -4,9 +4,17 @@ Windows x64 桌面应用。用于管理科研项目、事务日历、稿件与�
 
 ## 下载与安装
 
-[下载 RC30 安装包](https://github.com/spadelinx/ResearchOS-Downloads/releases/download/v0.1.0-rc.30/ResearchOS-0.1.0-rc.30-Windows-x64-setup.exe) · [查看所有版本](https://github.com/spadelinx/ResearchOS-Downloads/releases) · 下载发布附件中的 Windows x64 安装程序。系统需要 Microsoft Edge WebView2，应用已包含 Node.js 运行时。候选版未使用 Windows 代码签名证书。可使用 PowerShell 的 `Get-FileHash` 命令核对发布页列出的 SHA-256。
+[下载 RC31 安装包](https://github.com/spadelinx/ResearchOS-Downloads/releases/download/v0.1.0-rc.31/ResearchOS-0.1.0-rc.31-Windows-x64-setup.exe) · [查看所有版本](https://github.com/spadelinx/ResearchOS-Downloads/releases) · 下载发布附件中的 Windows x64 安装程序。系统需要 Microsoft Edge WebView2，应用已包含 Node.js 运行时。候选版未使用 Windows 代码签名证书。可使用 PowerShell 的 `Get-FileHash` 命令核对发布页列出的 SHA-256。
 
 旧版用户请先退出应用，备份用户目录中的 `.researchos` 文件夹，包括主库和题录库。自定义数据库需单独备份。RC6 及之前版本需手动安装一次。若提示卸载旧版，请保留用户数据。旧版免安装用户请在升级后从开始菜单打开新版本。
+
+## RC31 新功能
+
+「添加 AI」流程重做：服务只填连接信息（协议、接口地址、Key），模型从服务返回的列表里多选保存。一个服务可保存多个模型，服务卡片上每个模型都是可点的胶囊，点一下即「使用中」；不同服务的已保存模型可在同一处互相切换，编辑一个服务不会影响其它服务的选择。
+
+新增服务商预设：DeepSeek、通义千问、Kimi、智谱 GLM、MiniMax、火山方舟（豆包）、OpenAI、Anthropic Claude、Google Gemini、OpenRouter；展开后还有硅基流动、阶跃星辰、Groq、Mistral、xAI Grok、NVIDIA NIM；本机 Ollama / LM Studio / vLLM / llama.cpp 与自定义配置。填好 Key 后自动读取模型列表，可筛选、可多选，也可手动添加接口不返回的模型名。新增「测试连接」显示模型是否响应与耗时；API Key 支持显示/隐藏；本机回环地址的兼容服务可不填 Key，远程接口仍需 HTTPS 与 Key。科研简报的「AI 述评」工具栏新增「使用模型」下拉，用时直接切换所有已保存的模型。旧版单一模型配置在打开时自动升级为模型库，密钥加密与 WebDAV 行为不变。
+
+主库结构不变（仍为 v20），可与 RC30 直接互相打开；升级前请退出工作台并备份主库和独立题录库，使用 WebDAV 时请先升级所有设备至 RC31 再同步。
 
 ## RC30 新功能
 
